@@ -10,15 +10,9 @@ Skill packaged by **LuisMDev** ([@LuisMDev on X](https://x.com/LuisMDev)). I'm b
 
 ## Install
 
-For all your projects:
-
 ```bash
-git clone https://github.com/luisMDev/game-mechanics-skill.git
-mkdir -p ~/.claude/skills
-cp -r game-mechanics-skill/skills/game-mechanics ~/.claude/skills/
+npx skills add luisMDev/game-mechanics-skill
 ```
-
-For one project only, copy the folder to `.claude/skills/` inside it.
 
 ## Use
 
